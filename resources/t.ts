@@ -580,7 +580,7 @@ export const resources: Resource[] = [
         name: 'TradesJobs.Now',
         description:
             'Free, no-auth, CORS-enabled REST JSON API, OpenAPI 3.1 spec, and Streamable HTTP MCP server for US skilled-trades jobs, BLS and union wages, and 51-state licensing data.',
-        categories: ['Public APIs', 'Jobs', 'AI'],
+        categories: ['Job', 'AI'],
         url: 'https://tradesjobs.now/mcp-server',
         keywords: ['public api', 'mcp server', 'jobs api', 'open data', 'openapi'],
     },
